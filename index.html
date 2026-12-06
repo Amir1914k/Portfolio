@@ -416,9 +416,8 @@
       <div class="hero-text">
         <div class="eyebrow">PhD · Biomedical Engineering · UConn</div>
         <h1>Amir <span class="glow">Karimi</span></h1>
-        <p class="intro">Ph.D. Graduate (University of Connecticut, 2026) | Research Engineer Intern at Bosch USA. Currently building impactful R&D solutions and actively seeking full-time roles in Embedded Systems and Firmware Engineering.</p>
-        <p class="intro-sub">My initial OPT is approved through 2027, and I am eligible for a two-year STEM OPT extension covering 2028 and 2029.</p>
-        <p class="intro-sub" style="margin-top:8px">Currently based in the Bay Area, CA, and open to relocating anywhere in the U.S.</p>
+        <p class="intro">I earned my Ph.D. from the University of Connecticut in 2026 and am currently a Research Engineer Intern at Bosch USA. My background spans the hardware-software stack, from PCB design, simulation, and embedded firmware to digital signal processing (DSP) and audio signal processing gained during my internship.</p>
+        <p class="intro-sub">Currently based in the Bay Area, I have initial OPT approved for 2027 with two additional years of STEM OPT eligibility through 2029, and I am open to relocating anywhere in the U.S. for full-time embedded systems, firmware, or hardware engineering roles.</p>
 
         <!-- Projects link -->
         <button class="nav-btn projects-btn" onclick="document.getElementById('projects').scrollIntoView({behavior:'smooth'})">▸ Main Projects</button>
@@ -627,17 +626,7 @@
       <div class="skill-col">
         <div class="skill-col-title">Firmware Development, Protocols &amp; Peripherals</div>
         <div class="skill-col-body">
-          <p>I spend most of my time really deep in the weeds with low-level peripherals, making sure the communication in mixed-signal systems is bulletproof. A big part of that has been writing custom SPI drivers from scratch. The main reason I do this instead of relying on standard libraries is to guarantee high-speed, reliable data transfer across different architectures without any hidden bottlenecks.</p>
-
-          <p>For example, in my STM32 current source board (<a class="proj-link" href="#projects">Project 1</a>), I needed that custom SPI to tightly control external 12-bit DACs and digital potentiometers. I also used custom SPI in my multi-channel DAQ platform (<a class="proj-link" href="#projects">Project 2</a>) to drive micro-SD cards; I needed continuous edge-logging, and a custom driver was the best way to ensure the system didn't hang while writing data.</p>
-
-          <p>For wireless telemetry, I keep things asynchronous and reliable by configuring UART ports at a 9600 baud rate to talk to Bluetooth SPP modules. It gives me a stable pipeline to get data out of the system. On the sensing side, I push internal 12-bit SAR ADCs pretty hard, running them at high sampling rates up to 354 kSpS. The specific reason I need it that fast is to ensure I can accurately capture high-speed voltage transients that a slower sample rate would completely miss.</p>
-
-          <p>I pair that with really precise discrete GPIO control to manage timed step-function switching exactly when the system demands it. Because everything I do has incredibly strict timing constraints, I spend a lot of time doing advanced clock management. In <a class="proj-link" href="#projects">Project 1</a>, for instance, I couldn't rely on default clock settings. I had to configure the MCU core clock to exactly 96 MHz using external oscillators, internal PLLs, and frequency dividers. The whole reason for diving that deep into the clock tree was to lock in a rigid, 1-microsecond resolution so my custom waveform generation wouldn't drift.</p>
-
-          <p>Pulling in all that high-speed data creates memory bottlenecks. To optimize the data pipelines and prevent the system from choking, I set it up to write the raw, digitized 12-bit data directly into the MCU's internal flash memory. It is the best way to ensure absolutely zero data loss during those heavy, high-speed acquisition bursts.</p>
-
-          <p><span class="aside">At the end, I'm still learning!</span></p>
+          <p>You can check out my recent preprint, which covers the embedded systems and bare-metal ARM Cortex-M4 firmware work I completed during my Ph.D.: <a class="proj-link" href="https://www.preprints.org/manuscript/202612.0319" target="_blank" rel="noopener">https://www.preprints.org/manuscript/202612.0319</a></p>
         </div>
       </div>
 
@@ -650,7 +639,7 @@
       <button class="back-link" style="margin-bottom:0" onclick="window.scrollTo({top:0,behavior:'smooth'})">◂ Back to all skills</button>
       <h2 style="margin-bottom:0">Signal Processing &amp; DSP / Software &amp; Scripting</h2>
     </div>
-    <div class="skill-cols" style="grid-template-columns:1fr">
+    <div class="skill-cols" style="grid-template-columns:1fr 1fr">
 
       <div class="skill-col">
         <div class="skill-col-title">Signal Processing &amp; DSP / Software &amp; Scripting</div>
@@ -661,6 +650,13 @@
           <p>Where am I at with Python right now? Honestly, if you take away my AI tools, I can write scripts to plot and visualize my circuit data, a very classic 'hardware engineer trying to code' vibe! I know I definitely need to put in more hours to get comfortable doing the advanced DSP and signal processing stuff natively in Python.</p>
           <img loading="lazy" src="p13.png" alt="Signal processing validation" class="proj-img-top" style="margin-top:12px;max-height:340px" />
           <p style="margin-top:10px"><span class="aside">By 'validation,' I just mean plotting the data against each other and pulling out some key features to prove my hardware gets the exact same results as the reference device.</span></p>
+        </div>
+      </div>
+
+      <div class="skill-col">
+        <div class="skill-col-title">Bosch Research Internship, Audio Processing &amp; Embedded DSP</div>
+        <div class="skill-col-body">
+          <p>My internship is still active, so I can't go into specifics, but I'm working on audio processing and picking up serious DSP skills. Similar public concept here: <a class="proj-link" href="https://newatlas.com/wearables/google-ultrasound-heart-rate-anc-headphones/" target="_blank" rel="noopener">https://newatlas.com/wearables/google-ultrasound-heart-rate-anc-headphones/</a>, easily the most fascinating project area for me.</p>
         </div>
       </div>
 
